@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.2.0",
-    "generatedAt": "2026-12-17T05:09:45.887216644Z",
+    "version": "1.3.0",
+    "generatedAt": "2026-12-17T05:10:30.735378468Z",
     "templateType": "trip_f",
     "propertyId": "58ee753c-4c96-48fa-bc0e-6d5b10d9d9c8",
     "homepageId": "845d4c54-b87f-4f13-9a64-a470df75c09d"
@@ -2711,7 +2711,6 @@
       "roomtypes": [
         {
           "id": "144134bb-e7f6-4190-a9e4-4a52e32f6b20",
-          "name": "201호(스파/풀빌라)",
           "images": [
             {
               "id": "d9d65e62-3741-4acb-bf8f-87e293ce3478",
@@ -2898,7 +2897,6 @@
         },
         {
           "id": "ceeb3f95-20d7-4f1b-94c7-afa0497e3c34",
-          "name": "202호(스파)",
           "images": [
             {
               "id": "01137b5f-1439-4c6d-9947-4770816705b5",
@@ -3058,7 +3056,6 @@
         },
         {
           "id": "9bf78f69-e142-4d3a-aa81-a3af50cb9caf",
-          "name": "203호(스파)",
           "images": [
             {
               "id": "cef4ec0c-0a4b-487b-98ad-cdf5d7c1f3d0",
@@ -3209,7 +3206,6 @@
         },
         {
           "id": "7593fc0d-42e2-4f37-860b-dba714adcce4",
-          "name": "301호(스파)",
           "images": [
             {
               "id": "c9f83363-2b09-480f-9d43-84b497490240",
@@ -3378,7 +3374,6 @@
         },
         {
           "id": "7deb1274-cf4b-487a-a9b9-c569de533602",
-          "name": "302호(스파)",
           "images": [
             {
               "id": "260135c2-09e0-4b7d-b559-7fb3af308b52",
@@ -3547,7 +3542,6 @@
         },
         {
           "id": "78c7b5ce-6fbb-4d0d-889d-f93eb111c8df",
-          "name": "303호(스파)",
           "images": [
             {
               "id": "17227924-cc3f-447f-bf74-0eb15844dcdd",
@@ -3707,7 +3701,6 @@
         },
         {
           "id": "f5ecfbb1-a302-4101-abd5-9e2c6531b195",
-          "name": "401호(스파)",
           "images": [
             {
               "id": "9eed04a0-6ca9-4e71-96cb-451653d3dcc5",
@@ -3876,7 +3869,6 @@
         },
         {
           "id": "1f2f8e5e-ab74-4a75-a1f9-08919e1a5366",
-          "name": "402호",
           "images": [
             {
               "id": "d3de7915-4fc2-470e-b01e-01f5ca0bee1c",
